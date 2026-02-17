@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [mysuite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="my tests(failed)">
+    <classes>
+      <class name="day22_TestNGDemo.OrangeHRMTest">
+        <methods>
+          <include name="testLogin"/>
+          <include name="openapp"/>
+          <include name="testLogo"/>
+        </methods>
+      </class> <!-- day22_TestNGDemo.OrangeHRMTest -->
+    </classes>
+  </test> <!-- my tests(failed) -->
+</suite> <!-- Failed suite [mysuite] -->
